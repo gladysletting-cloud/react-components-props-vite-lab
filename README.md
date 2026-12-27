@@ -92,3 +92,14 @@ If the article takes 30 minutes or longer to read:
 
 There aren't tests for this feature, so you'll have to rely on running the code
 in the browser to see if your implementation works!
+
+## How to Run This Project
+
+1. Install the dependencies: `npm install`
+2. Start the app: `npm run dev`
+3. Open the address shown in the terminal.
+4. Run the tests: `npm test`
+
+## Screenshot
+
+![Blog site](./screenshot.png)
